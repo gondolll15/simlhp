@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMLHP | Inspektorat Kabupaten Deli Serdang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loadingScreen">
+    <div class="particles" id="particles"></div>
+    <div class="loader-content">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="logo-glow">
+        <img src="maskot.png" alt="Logo Inspektorat" class="loading-logo">
+      </div>
+      <h1>SIMLHP</h1>
+      <p>INSPEKTORAT KABUPATEN DELI SERDANG</p>
+      <div class="loading-bar"><span id="progressBar"></span></div>
+      <small id="loadingText">Menyiapkan aplikasi...</small>
+    </div>
+  </div>
+
+  <!-- LOGIN -->
+  <section id="loginPage" class="login-page hidden">
+    <div class="login-decoration"></div>
+    <div class="login-card">
+      <div class="login-logo">
+        <img src="ip.png" alt="Logo Inspektorat">
+      </div>
+      <p class="eyebrow">INSPEKTORAT KABUPATEN</p>
+      <h1>DELI SERDANG</h1>
+      <p class="login-subtitle">Sistem Informasi Laporan Hasil Pemeriksaan</p>
+      <div class="gold-line"></div>
+      <form id="loginForm">
+        <label>Username</label>
+        <input id="username" type="text" placeholder="Masukkan username" required>
+        <label>Password</label>
+        <input id="password" type="password" placeholder="Masukkan password" required>
+        <button type="submit" class="primary-btn">MASUK KE APLIKASI <span></span></button>
+        <p id="loginError" class="error-message"></p>
+      </form>
+      <div class="demo-info">Akun demo: <b>admin</b> / <b>admin123</b></div>
+      <small class="login-footer">SIMLHP • Inspektorat Kabupaten Deli Serdang</small>
+    </div>
+  </section>
+
+  <!-- APPLICATION -->
+  <div id="app" class="app hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <img src="ip.png" alt="Logo">
+        <div><b>SIMLHP</b><small>INSPEKTORAT DELI SERDANG</small></div>
+      </div>
+      <div class="menu-label">MENU UTAMA</div>
+      <nav id="navigation">
+        <button class="nav-link active" data-page="dashboard">▦ <span>Dashboard</span></button>
+        <button class="nav-link" data-page="pemeriksaan">▤ <span>Data Pemeriksaan</span></button>
+        <button class="nav-link" data-page="lhp">▣ <span>Data LHP</span></button>
+        <button class="nav-link" data-page="temuan">◈ <span>Data Temuan</span></button>
+        <button class="nav-link" data-page="rekomendasi">◇ <span>Rekomendasi</span></button>
+        <button class="nav-link" data-page="tindaklanjut">✓ <span>Tindak Lanjut</span></button>
+        <button class="nav-link" data-page="opd">▥ <span>Data OPD</span></button>
+        <button class="nav-link" data-page="laporan">▧ <span>Laporan / Cetak</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note">Sistem Informasi<br><b>Pengawasan Internal</b></div>
+        <button id="logoutBtn" class="logout-btn">↪ Keluar</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button id="menuToggle" class="menu-toggle">☰</button>
+        <div><span class="top-eyebrow">INSPEKTORAT KABUPATEN DELI SERDANG</span><h2 id="pageTitle">Dashboard</h2></div>
+        <div class="user-chip">
+    <span class="user-avatar">
+        <img src="avatar.png" alt="Logo Inspektorat">
+    </span>
+
+    <span>
+        <b>Administrator</b>
+        <small>Admin SIMLHP</small>
+    </span>
+</div>
+</header>
+
+      <section id="pageContent" class="page-content"></section>
+      <footer>© <span id="year"></span> SIMLHP • Inspektorat Kabupaten Deli Serdang</footer>
+    </main>
+  </div>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-heading"><h3 id="modalTitle">Tambah Data</h3><button id="closeModal" type="button">×</button></div>
+      <form id="recordForm">
+        <div id="formFields" class="form-fields"></div>
+        <div class="modal-actions">
+          <button type="button" id="cancelModal" class="secondary-btn">Batal</button>
+          <button type="submit" class="primary-btn">Simpan Data</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
